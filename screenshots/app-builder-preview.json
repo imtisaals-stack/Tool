@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Arma Config Forge",
+      "hasCanvas": false,
+      "bodyTextLen": 597,
+      "bodyTextHash": "12bbed0e44a5225a370e7d334eab80d79cd5d4492a84ba821f4466854692ec81",
+      "bodyTextPrefix": "Config Forge STL, OBJ, PLY, glTF or MLOD in — ported P3D and add",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Arma Config Forge",
+      "hasCanvas": true,
+      "bodyTextLen": 597,
+      "bodyTextHash": "12bbed0e44a5225a370e7d334eab80d79cd5d4492a84ba821f4466854692ec81",
+      "bodyTextPrefix": "Config Forge STL, OBJ, PLY, glTF or MLOD in — ported P3D and add",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
